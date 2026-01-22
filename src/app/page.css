@@ -1,0 +1,19 @@
+.active {
+  background-color: lightcoral;
+}
+
+.page {
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  height: 100vh
+}
+
+.active button {
+  background-color: lightblue;
+}
+
+.active input {
+  background-color: azure;
+}
